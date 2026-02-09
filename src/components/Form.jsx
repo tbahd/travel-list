@@ -42,8 +42,8 @@ function Form({onAddItems}) {
             value={description}
             onChange={(e) => setDescription(e.target.value)}
           />
-          <button>Add</button>
         </div>
+        <button>Add</button>
       </form>
     );
 }
