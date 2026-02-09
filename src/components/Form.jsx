@@ -27,7 +27,7 @@ function Form({onAddItems}) {
     return (
       <form className="add-form" onSubmit={handleSubmit}>
         <h3>What do you need for your trip</h3>
-        
+
         <div className="form-row">
           <select value={quantity} onChange={handleQuantityChange}>
             {Array.from({ length: 20 }, (_, i) => i + 1).map((num) => (
@@ -42,6 +42,7 @@ function Form({onAddItems}) {
             value={description}
             onChange={(e) => setDescription(e.target.value)}
           />
+          <button>Add</button>
         </div>
       </form>
     );
