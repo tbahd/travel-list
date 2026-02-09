@@ -3,6 +3,9 @@
 
 A simple React application that helps users create and manage a packing list. Users can add items, mark them as packed, delete individual items, or clear the entire list. The app also shows packing statistics.
 
+## Demo
+https://trip-list-app.netlify.app
+
 ## Features
 
 * Add new items to the packing list
